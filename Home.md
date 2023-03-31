@@ -2,9 +2,6 @@
 >   <source media="(prefers-color-scheme: light)" srcset="https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/light-theme/tip.svg">
 >   <img alt="Tip" src="https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/dark-theme/tip.svg">
 > </picture><br>
->
-> * JWT token must be sent with Authorization parameter in HTTP Header.
-> * Login must be make with Basic Auth.
 
 **Register and Login**
 ---------------
