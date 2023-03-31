@@ -2,6 +2,7 @@
 >   <source media="(prefers-color-scheme: light)" srcset="https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/light-theme/tip.svg">
 >   <img alt="Tip" src="https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/dark-theme/tip.svg">
 > </picture><br>
+> All requests were sent via Postman.
 
 **Register and Login**
 ---------------
@@ -9,15 +10,7 @@
 Parameters: username, password
 
 ![](https://img.shields.io/badge/Public-teal?style=times-new-roman) ![](https://img.shields.io/badge/GET-green?style=times-new-roman)  **`/login`**
-* Log in with this address as Basic Auth with Postman. <br />
-
-Response:
-
-```json
-{ "JWT Token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiVGFsaGEgw4dha2FsIn0.xuynhsIExz0F_KteRuLq0HzzzOpqKN54XB7XqZEhgig" }
-```
-
-***
+Parameters: username, password
 
 **Profile Operations**
 ---------------
